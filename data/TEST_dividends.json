@@ -1,0 +1,8 @@
+[
+  {"month":"Ottobre","investments":{"azioni":{"NOVA":420}},"year":2025},
+  {"month":"Dicembre","investments":{"ETF":{"global_equity":1350,"emerging_markets":410},"bonds":{"government_bonds":780}},"year":2025},
+  {"month":"Marzo","investments":{"ETF":{"global_equity":1280,"emerging_markets":390},"azioni":{"NORDIC":310}},"year":2026},
+  {"month":"Aprile","investments":{"azioni":{"NOVA":460}},"year":2026},
+  {"month":"Giugno","investments":{"ETF":{"global_equity":1490,"emerging_markets":450},"bonds":{"government_bonds":820}},"year":2026},
+  {"month":"Agosto","investments":{"azioni":{"NORDIC":350,"NOVA":180}},"year":2026}
+]
