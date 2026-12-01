@@ -1,4 +1,5 @@
 [
   {"month":"Aprile","investments":{"azioni":{"CRIN":3140,"48CA":659}},"year":2026,"_meta":{"investments":{"kind":"group"},"investments.azioni":{"kind":"group"},"investments.azioni.CRIN":{"kind":"field"},"investments.azioni.48CA":{"kind":"field"}}},
+  {"month":"Maggio","investments":{"azioni":{"EAM":248.65}},"year":2026,"_meta":{"investments":{"kind":"group"},"investments.azioni":{"kind":"group"},"investments.azioni.EAM":{"kind":"field"}}},
   {"month":"Novembre","investments":{"azioni":{"CRIN":7545.78,"48CA":345.88}},"year":2026,"_meta":{"investments":{"kind":"group"},"investments.azioni":{"kind":"group"},"investments.azioni.CRIN":{"kind":"field"},"investments.azioni.48CA":{"kind":"field"}}}
 ]
