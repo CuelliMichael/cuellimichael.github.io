@@ -1,1 +1,3 @@
-[]
+[
+  {"month":"Novembre","investments":{"azioni":{"CRIN":7545.78,"48CA":345.88}},"year":2026,"_meta":{"investments":{"kind":"group"},"investments.azioni":{"kind":"group"},"investments.azioni.CRIN":{"kind":"field"},"investments.azioni.48CA":{"kind":"field"}}}
+]
